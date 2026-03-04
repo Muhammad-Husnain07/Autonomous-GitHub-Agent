@@ -113,7 +113,7 @@ class LLMClient:
         self.api_key = api_key
         self.base_url = "https://openrouter.ai/api/v1"
     
-    def chat(self, messages, model="llama-3.1-8b-instruct"):
+    def chat(self, messages, model="arcee-ai/trinity-large-preview:free"):
         """Send chat message to LLM"""
         if not self.api_key:
             raise ValueError("OpenRouter API key not configured")
